@@ -1,0 +1,16 @@
+{
+ "location": {
+  "latitude": 37.13,
+  "longitude": -107.64,
+  "elevation": 2005.0,
+  "irradiance_time_offset": 0.0
+ },
+ "meteo_data": {
+  "radiation_db": "PVGIS-NSRDB",
+  "meteo_db": "ERA5",
+  "year_min": 2005,
+  "year_max": 2015,
+  "use_horizon": false,
+  "horizon_db": null
+ }
+}

@@ -435,7 +435,7 @@ with tabs[2]:
         f1.add_bar(x=["Floating PV", "Ground PV"], y=[R["lcoe_fpv"], R["lcoe_gnd"]], marker_color=[C_FPV, C_GND],
                    text=[f"${R['lcoe_fpv']:.1f}", f"${R['lcoe_gnd']:.1f}"], textposition="inside",
                    insidetextanchor="middle", textfont=dict(color="white", size=16))
-        f1.add_hline(y=inp["avoided_cost"], line=dict(color=green, dash="dash"),
+        f1.add_hline(y=inp["avoided_cost"], line=dict(color="green", dash="dash"),
                      annotation_text=f"Cost to buy power: ${inp['avoided_cost']:.0f}/MWh ⚠",
                      annotation_position="top right", annotation_bgcolor="rgba(50,175,50,0.85)")
         f1.update_layout(title=f"Levelized cost of energy, {int(inp['life'])}-yr ($/MWh)", yaxis_title="$/MWh",

@@ -78,7 +78,7 @@ REGISTER = [
     # ---------------------------------------------------------------- Finance & grid
     ("disc", "Finance & grid", "Real discount rate", 0.05, 0.03, 0.07, "1/yr", "Analysis Plan", "Assumed", False),
     ("life", "Finance & grid", "Analysis period", 25.0, 20.0, 30.0, "yr", "Module warranty; Analysis Plan", "Assumed", False),
-    ("avoided_cost", "Finance & grid", "LPEA estimated purchase cost (fixed)", 57.0, 40.0, 71.0, "$/MWh", "LPEA 2023 purchased power ~$71/MWh (Annual Report/EIA-861) less ~20 % Mercuria reduction (Colorado Sun 2026)", "Calculated", True),
+    ("avoided_cost", "Finance & grid", "LPEA estimated purchase cost (fixed)", 70.0, 40.0, 71.0, "$/MWh", "LPEA 2023 purchased power ~$71/MWh (Annual Report/EIA-861) less ~20 % Mercuria reduction (Colorado Sun 2026)", "Calculated", True),
     ("ef_co2", "Finance & grid", "Grid CO2 emission factor", 0.47, 0.35, 0.74, "t CO2/MWh", "EPA eGRID2023 rev2 RMPA 1,036.6 lb/MWh [16]; high = non-baseload rate", "Sourced", False),
     ("lpea_sales_mwh", "Finance & grid", "LPEA annual sales", 847336.0, None, None, "MWh/yr", "LPEA 2025 [1]", "Sourced", False),
     ("must_take_mw", "Finance & grid", "Other must-take generation during PV hours", 0.0, 0.0, 30.0, "MW", "Assumed (existing contracts)", "Assumed", True),
@@ -111,5 +111,3 @@ SIDEBAR = {
     "Costs": ["c_gnd_per_panel", "c_fpv_per_panel", "c_sub_cable_per_km", "om_gnd", "om_fpv"],
     "Finance & emissions": ["disc", "life", "ef_co2"],
 }
-
-avoided_cost = 70

@@ -111,3 +111,5 @@ SIDEBAR = {
     "Costs": ["c_gnd_per_panel", "c_fpv_per_panel", "c_sub_cable_per_km", "om_gnd", "om_fpv"],
     "Finance & emissions": ["disc", "life", "ef_co2"],
 }
+
+avoided_cost = 70

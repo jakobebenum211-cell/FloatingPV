@@ -437,7 +437,7 @@ with tabs[2]:
                    insidetextanchor="middle", textfont=dict(color="white", size=16))
         f1.add_hline(y=inp["avoided_cost"], line=dict(color=C_LOAD, dash="dash"),
                      annotation_text=f"Cost to buy power: ${inp['avoided_cost']:.0f}/MWh ⚠",
-                     annotation_position="top right", annotation_bgcolor="rgba(255,255,255,0.85)")
+                     annotation_position="top right", annotation_bgcolor="rgba(50,255,50,0.85)")
         f1.update_layout(title=f"Levelized cost of energy, {int(inp['life'])}-yr ($/MWh)", yaxis_title="$/MWh",
                          showlegend=False, bargap=0.5)
         st.plotly_chart(fig_layout(f1, hovermode="closest"), width="stretch")

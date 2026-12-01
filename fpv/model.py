@@ -171,10 +171,9 @@ def evaluate(inp: dict, ctx: Context, center=None, detail=True) -> dict:
         ra = evap.rise_annual_depth(ctx.rise, lk["polygon"].area / M2_PER_ACRE)
         rise_ft = float(ra[ra.index >= 2012].mean())
 
-    # Changed ts for the presentation
-    #er = {"Penman (computed)": es["e_open_ft"], "Reclamation RISE (measured record)": rise_ft or np.nan,
-         # "Manual": inp["er_manual_ft"]}[inp["er_source"]]
-    er = 1.76
+    
+    er = {"Penman (computed)": es["e_open_ft"], "Reclamation RISE (measured record)": rise_ft or np.nan,
+         "Manual": inp["er_manual_ft"]}[inp["er_source"]]
     R = es["reduction"] if inp["r_source"] == "Computed (physical)" else inp["r_manual"]
     water_saved = a_cov_ac * er * R          # Eq. 6: V = A_cov * ER * R
     water_saved_rise = a_cov_ac * (rise_ft or np.nan) * R

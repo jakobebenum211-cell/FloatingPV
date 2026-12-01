@@ -1,0 +1,6 @@
+.venv/
+floatingSolar-env/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml

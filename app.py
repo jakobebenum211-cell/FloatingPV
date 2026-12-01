@@ -68,7 +68,7 @@ if "inp" not in st.session_state:
 inp = st.session_state.inp
 
 # Always use the latest avoided cost from inputs.py
-inp["avoided_cost"] = inputs.defaults()["avoided_cost"]
+# inp["avoided_cost"] = inputs.defaults()["avoided_cost"]
 
 weather = WEATHER[0]  # PVGIS-NSRDB: closest to measured CoAgMET data (V2) and supplies evaporation met data
 ctx = get_ctx(weather)

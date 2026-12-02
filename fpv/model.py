@@ -174,7 +174,7 @@ def evaluate(inp: dict, ctx: Context, center=None, detail=True) -> dict:
     
     # er = {"Penman (computed)": es["e_open_ft"], "Reclamation RISE (measured record)": rise_ft or np.nan,
          # "Manual": inp["er_manual_ft"]}[inp["er_source"]]
-    er = 1.78
+    er = 99
 
     
     R = es["reduction"] if inp["r_source"] == "Computed (physical)" else inp["r_manual"]

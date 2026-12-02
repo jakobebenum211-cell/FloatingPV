@@ -174,7 +174,7 @@ def evaluate(inp: dict, ctx: Context, center=None, detail=True) -> dict:
     
     # er = {"Penman (computed)": es["e_open_ft"], "Reclamation RISE (measured record)": rise_ft or np.nan,
       #    "Manual": inp["er_manual_ft"]}[inp["er_source"]]
-    er = 1.78
+    er = 1.76
     
     R = es["reduction"] if inp["r_source"] == "Computed (physical)" else inp["r_manual"]
     water_saved = a_cov_ac * er * R          # Eq. 6: V = A_cov * ER * R

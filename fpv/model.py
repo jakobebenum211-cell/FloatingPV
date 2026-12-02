@@ -172,9 +172,8 @@ def evaluate(inp: dict, ctx: Context, center=None, detail=True) -> dict:
         rise_ft = float(ra[ra.index >= 2012].mean())
 
     
-    # er = {"Penman (computed)": es["e_open_ft"], "Reclamation RISE (measured record)": rise_ft or np.nan,
-         # "Manual": inp["er_manual_ft"]}[inp["er_source"]]
-    er = 99
+     er = {"Penman (computed)": es["e_open_ft"], "Reclamation RISE (measured record)": rise_ft or np.nan,
+          "Manual": inp["er_manual_ft"]}[inp["er_source"]]
 
     
     R = es["reduction"] if inp["r_source"] == "Computed (physical)" else inp["r_manual"]
